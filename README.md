@@ -1,8 +1,8 @@
 # ncdu for TerraMaster TOS
 
-ncdu 是通过 SSH 使用的磁盘占用分析工具。本仓库发布 TOS 7 原生 Deb，支持 x86_64（amd64）及 aarch64（arm64）。
+ncdu 是在终端运行的磁盘占用分析工具。本仓库发布 TOS 7 原生 Deb，支持 x86_64（amd64）及 aarch64（arm64）。
 
-从 [Releases](https://github.com/LuYifei-TOS-CLI/tos-ncdu/releases) 下载对应架构的 Deb 和 SHA256SUMS，核对摘要后，在 TOS 应用中心选择手动安装。登录 SSH，运行以下命令，以当前用户权限只读查看指定目录。
+从 [Releases](https://github.com/LuYifei-TOS-CLI/tos-ncdu/releases) 下载对应架构的 Deb 和 SHA256SUMS，核对摘要后，在 TOS 应用中心选择手动安装。安装后在终端运行以下命令，即可只读查看指定目录的空间占用。TOS 的 superuser 用户可直接打开「终端」应用。
 
 ```sh
 ncdu -r /要分析的目录
